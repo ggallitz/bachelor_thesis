@@ -1,0 +1,32 @@
+{
+  "best_val_map50_95": 0.7865153309401002,
+  "best_val_map50": 0.9794680811086538,
+  "best_cfg": {
+    "lr0": 0.0008870553653009662,
+    "weight_decay": 4.232389264488741e-05,
+    "momentum": 0.9397570672454877,
+    "lrf": 0.06429131822687077,
+    "warmup_epochs": 2.920887972294856,
+    "mosaic": 0.5028503829195136,
+    "mixup": 0.17054397840965707,
+    "hsv_h": 0.007871636396974163,
+    "hsv_s": 0.6725452322921153,
+    "hsv_v": 0.03204458609623475,
+    "degrees": 1.858249609807232,
+    "translate": 0.11900702129000554,
+    "scale": 0.4726487875228631,
+    "shear": 0.4704077900018624,
+    "fliplr": 0.059943306973562094,
+    "close_mosaic": 12
+  },
+  "best_run_name": "trial_013",
+  "model_ckpt": "yolo11s.pt",
+  "data_yaml": "dataset_full/data.yaml",
+  "imgsz": 640,
+  "epochs": 20,
+  "batch": 32,
+  "device": "0",
+  "seed": 42,
+  "optimizer": "SGD",
+  "patience": 15
+}

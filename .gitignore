@@ -35,8 +35,7 @@ gradio/
 # YOLO / Ultralytics model output
 # ----------------------------------------
 detect/weights/
-runs/
-*.pt
+
 
 # ----------------------------------------
 # Jupyter notebook checkpoints
