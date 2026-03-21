@@ -36,13 +36,13 @@ The full pipeline can be tested through the Gradio app.
    ```bash
    pip install -r requirements.txt
 
-	3.	Add your own OpenAI API key to the .env file:
+3.	Add your own OpenAI API key to the .env file:
 
 OPENAI_API_KEY=your_api_key_here
 
 
 
-Start the App
+**Start the App**
 
 Run:
 
@@ -50,13 +50,11 @@ python gradio_app.py
 
 After that, Gradio will provide a local URL in the terminal which you can open in your browser.
 
-Notes
+**Notes**
 
 The full training dataset is not included in this repository due to storage constraints. It can be made available upon request.
 
 Some folders may contain experimental or generated artefacts created during development and testing.
 
-Thesis Context
 
-This repository supports the technical part of my bachelor thesis on improving price and assortment transparency in grocery retail through a computer-vision-based approach.
 
