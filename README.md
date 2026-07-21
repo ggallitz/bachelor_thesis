@@ -45,8 +45,9 @@ OPENAI_API_KEY=your_api_key_here
 **Start the App**
 
 Run:
-
+   ```python
 python gradio_app.py
+```
 
 After that, Gradio will provide a local URL in the terminal which you can open in your browser.
 
