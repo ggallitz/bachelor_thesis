@@ -1,0 +1,1026 @@
+{
+  "byte3": {
+    "abstained": 0,
+    "accepted": 3,
+    "bytes": 3022791,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 4,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "miss",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 2,
+      "barcode_n": 4,
+      "name_exact": 1,
+      "name_n": 4,
+      "unit_exact": 2,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.47058823529411764,
+    "ocr_calls": 9,
+    "peak_rss": 791720,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "9bba6a12a6f838d5ad6d",
+    "seconds": 2.659486943000047,
+    "seconds_per_input_minute": 159.56978154000353,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 3,
+    "tracks": 3,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "byte_motion": {
+    "abstained": 0,
+    "accepted": 3,
+    "bytes": 3022557,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 4,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "miss",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 2,
+      "barcode_n": 4,
+      "name_exact": 1,
+      "name_n": 4,
+      "unit_exact": 2,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.7352941176470589,
+    "ocr_calls": 9,
+    "peak_rss": 827800,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "3dd4c9bd18dd77c075a9",
+    "seconds": 2.697615579000285,
+    "seconds_per_input_minute": 161.85750221999115,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 3,
+    "tracks": 3,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "dense": {
+    "abstained": 1,
+    "accepted": 3,
+    "bytes": 4000362,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 4,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 3,
+      "barcode_n": 4,
+      "name_exact": 2,
+      "name_n": 4,
+      "unit_exact": 2,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.5392156862745098,
+    "ocr_calls": 12,
+    "peak_rss": 935224,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "24a15cce682e367193ed",
+    "seconds": 3.9035329220000676,
+    "seconds_per_input_minute": 234.21249779999016,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 4,
+    "tracks": 4,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "detect1": {
+    "abstained": 1,
+    "accepted": 3,
+    "bytes": 1340604,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 4,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 3,
+      "barcode_n": 4,
+      "name_exact": 2,
+      "name_n": 4,
+      "unit_exact": 2,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.24509803921568626,
+    "ocr_calls": 4,
+    "peak_rss": 755316,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "5642705408e7eedf5e04",
+    "seconds": 1.9261550880000868,
+    "seconds_per_input_minute": 115.56989034001163,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 4,
+    "tracks": 4,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "drop": {
+    "abstained": 1,
+    "accepted": 3,
+    "bytes": 4007751,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 4,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 3,
+      "barcode_n": 4,
+      "name_exact": 2,
+      "name_n": 4,
+      "unit_exact": 2,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.24509803921568626,
+    "ocr_calls": 12,
+    "peak_rss": 827800,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "0a2ecaa5e49efa0080a7",
+    "seconds": 3.3085831399998824,
+    "seconds_per_input_minute": 198.51556091999555,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 4,
+    "tracks": 4,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "fusion": {
+    "abstained": 1,
+    "accepted": 3,
+    "bytes": 5299886,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 4,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 3,
+      "barcode_n": 4,
+      "name_exact": 2,
+      "name_n": 4,
+      "unit_exact": 2,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.27450980392156865,
+    "ocr_calls": 16,
+    "peak_rss": 935224,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "3efd701f42000880cae8",
+    "seconds": 4.429847982999945,
+    "seconds_per_input_minute": 265.7914339799936,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 4,
+    "tracks": 4,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "iou3": {
+    "abstained": 1,
+    "accepted": 3,
+    "bytes": 3980392,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 4,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 3,
+      "barcode_n": 4,
+      "name_exact": 2,
+      "name_n": 4,
+      "unit_exact": 2,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.27450980392156865,
+    "ocr_calls": 12,
+    "peak_rss": 770708,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "66f4093d41452b78e3f9",
+    "seconds": 3.26764672399986,
+    "seconds_per_input_minute": 196.0593534599866,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 4,
+    "tracks": 4,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "iou5": {
+    "abstained": 1,
+    "accepted": 3,
+    "bytes": 6646633,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 4,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 3,
+      "barcode_n": 4,
+      "name_exact": 2,
+      "name_n": 4,
+      "unit_exact": 2,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.27450980392156865,
+    "ocr_calls": 20,
+    "peak_rss": 791720,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "dbde2839790e9703ee61",
+    "seconds": 5.068937366999762,
+    "seconds_per_input_minute": 304.136772060001,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 4,
+    "tracks": 4,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "motion3": {
+    "abstained": 1,
+    "accepted": 3,
+    "bytes": 3980395,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 4,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 3,
+      "barcode_n": 4,
+      "name_exact": 2,
+      "name_n": 4,
+      "unit_exact": 2,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.27450980392156865,
+    "ocr_calls": 12,
+    "peak_rss": 827800,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "87266d6035340eadac27",
+    "seconds": 3.39317568100023,
+    "seconds_per_input_minute": 203.59108590000687,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 4,
+    "tracks": 4,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "oracle1": {
+    "abstained": 1,
+    "accepted": 3,
+    "bytes": 1314190,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 0,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 3,
+      "barcode_n": 4,
+      "name_exact": 3,
+      "name_n": 4,
+      "unit_exact": 3,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.0196078431372549,
+    "ocr_calls": 4,
+    "peak_rss": 354788,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "674595860977a6bcdea7",
+    "seconds": 1.0008679520001351,
+    "seconds_per_input_minute": 60.05262462000246,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 4,
+    "tracks": 4,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "oracle6": {
+    "abstained": 1,
+    "accepted": 3,
+    "bytes": 1314851,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 0,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 3,
+      "barcode_n": 4,
+      "name_exact": 3,
+      "name_n": 4,
+      "unit_exact": 2,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.00980392156862745,
+    "ocr_calls": 4,
+    "peak_rss": 1236680,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "963f607ae30a5ff1795e",
+    "seconds": 3.5315190090000215,
+    "seconds_per_input_minute": 211.89181806001216,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 4,
+    "tracks": 4,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "rectify": {
+    "abstained": 1,
+    "accepted": 3,
+    "bytes": 4993452,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 4,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 3,
+      "barcode_n": 4,
+      "name_exact": 2,
+      "name_n": 4,
+      "unit_exact": 2,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.27450980392156865,
+    "ocr_calls": 12,
+    "peak_rss": 906836,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "db82711f405f3b0aed8e",
+    "seconds": 3.4113677390000703,
+    "seconds_per_input_minute": 204.68269932000112,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 4,
+    "tracks": 4,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "sharpen": {
+    "abstained": 1,
+    "accepted": 3,
+    "bytes": 8668218,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 4,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 3,
+      "barcode_n": 4,
+      "name_exact": 2,
+      "name_n": 4,
+      "unit_exact": 2,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.5392156862745098,
+    "ocr_calls": 12,
+    "peak_rss": 935224,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "1703d14293c83786a367",
+    "seconds": 3.515930608999952,
+    "seconds_per_input_minute": 210.95639405999464,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 4,
+    "tracks": 4,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "thesis_detector": {
+    "abstained": 0,
+    "accepted": 3,
+    "bytes": 1014647,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 3,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "miss",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 2,
+      "barcode_n": 4,
+      "name_exact": 1,
+      "name_n": 4,
+      "unit_exact": 2,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.4411764705882353,
+    "ocr_calls": 3,
+    "peak_rss": 935224,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "0053bf70292775fe8050",
+    "seconds": 1.3660008140000173,
+    "seconds_per_input_minute": 81.96060881999983,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 3,
+    "tracks": 3,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "tiles": {
+    "abstained": 1,
+    "accepted": 3,
+    "bytes": 3994615,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 4,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 3,
+      "barcode_n": 4,
+      "name_exact": 2,
+      "name_n": 4,
+      "unit_exact": 2,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.27450980392156865,
+    "ocr_calls": 12,
+    "peak_rss": 859156,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "303f665a862ac57c01bb",
+    "seconds": 5.557259776000137,
+    "seconds_per_input_minute": 333.43617660001655,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 4,
+    "tracks": 4,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "v6": {
+    "abstained": 1,
+    "accepted": 3,
+    "bytes": 3981141,
+    "correct": 3,
+    "coverage": 0.75,
+    "covered": 3,
+    "detected": 4,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "g0",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {
+      "barcode_exact": 3,
+      "barcode_n": 4,
+      "name_exact": 3,
+      "name_n": 4,
+      "unit_exact": 2,
+      "unit_n": 3
+    },
+    "fragments": 0,
+    "full_price_recall": 0.75,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 4,
+    "name_cer": 0.28431372549019607,
+    "ocr_calls": 12,
+    "peak_rss": 1710516,
+    "precision_ci": [
+      0.4385,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.3006,
+      0.9544
+    ],
+    "read_joint": 0,
+    "read_price": 3,
+    "readable": 3,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.4385,
+      1.0
+    ],
+    "run": "4f0f446f89e14af7eb92",
+    "seconds": 9.52900566299968,
+    "seconds_per_input_minute": 571.7412048000006,
+    "small_detected": 0,
+    "small_labels": 0,
+    "tracked": 4,
+    "tracks": 4,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  }
+}

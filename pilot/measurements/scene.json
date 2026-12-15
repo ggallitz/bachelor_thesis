@@ -1,0 +1,238 @@
+{
+  "5ecdaeef4782e8c6cb3c": {
+    "abstained": 1,
+    "accepted": 5,
+    "bytes": 2361730,
+    "config": {},
+    "correct": 5,
+    "coverage": 0.8333333333333334,
+    "covered": 5,
+    "detected": 6,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "s5",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 1,
+    "fields": {},
+    "fragments": 0,
+    "full_price_recall": 0.8333333333333334,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 6,
+    "name_cer": null,
+    "ocr_calls": 18,
+    "peak_rss": 1022776,
+    "precision_ci": [
+      0.5655,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.4365,
+      0.9699
+    ],
+    "read_joint": 0,
+    "read_price": 5,
+    "readable": 5,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.5655,
+      1.0
+    ],
+    "seconds": 6.005126288999691,
+    "seconds_per_input_minute": 360.3081998400012,
+    "small_detected": 4,
+    "small_labels": 4,
+    "tracked": 6,
+    "tracks": 6,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "a77063eeb0a31e3b7562": {
+    "abstained": 1,
+    "accepted": 5,
+    "bytes": 2343578,
+    "config": {
+      "tracker": "byte_motion"
+    },
+    "correct": 5,
+    "coverage": 0.8333333333333334,
+    "covered": 5,
+    "detected": 6,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "s5",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 1,
+    "fields": {},
+    "fragments": 0,
+    "full_price_recall": 0.8333333333333334,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 6,
+    "name_cer": null,
+    "ocr_calls": 18,
+    "peak_rss": 1062612,
+    "precision_ci": [
+      0.5655,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.4365,
+      0.9699
+    ],
+    "read_joint": 0,
+    "read_price": 5,
+    "readable": 5,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.5655,
+      1.0
+    ],
+    "seconds": 5.947652039999866,
+    "seconds_per_input_minute": 356.8596873599927,
+    "small_detected": 4,
+    "small_labels": 4,
+    "tracked": 6,
+    "tracks": 6,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "df35a5a0acd6ca1d4ecf": {
+    "abstained": 2,
+    "accepted": 5,
+    "bytes": 2397598,
+    "config": {
+      "tiles": true
+    },
+    "correct": 5,
+    "coverage": 0.8333333333333334,
+    "covered": 5,
+    "detected": 6,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "s5",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 1,
+    "false_boxes": 4,
+    "fields": {},
+    "fragments": 0,
+    "full_price_recall": 0.8333333333333334,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 6,
+    "name_cer": null,
+    "ocr_calls": 21,
+    "peak_rss": 1051320,
+    "precision_ci": [
+      0.5655,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.4365,
+      0.9699
+    ],
+    "read_joint": 0,
+    "read_price": 5,
+    "readable": 5,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.5655,
+      1.0
+    ],
+    "seconds": 8.783420444000058,
+    "seconds_per_input_minute": 527.005819140013,
+    "small_detected": 4,
+    "small_labels": 4,
+    "tracked": 6,
+    "tracks": 7,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  },
+  "e5c040aae010d941559b": {
+    "abstained": 1,
+    "accepted": 5,
+    "bytes": 814725,
+    "config": {
+      "confidence": 0.8,
+      "k": 1,
+      "start": 0.8
+    },
+    "correct": 5,
+    "coverage": 0.8333333333333334,
+    "covered": 5,
+    "detected": 6,
+    "duplicate_rate": 0.0,
+    "errors": [
+      [
+        "s5",
+        "unreadable",
+        null
+      ]
+    ],
+    "extra_tracks": 0,
+    "false_boxes": 0,
+    "fields": {},
+    "fragments": 0,
+    "full_price_recall": 0.8333333333333334,
+    "joint_count": 0,
+    "joint_full": null,
+    "joint_n": 0,
+    "joint_readable": null,
+    "merges": 0,
+    "n": 6,
+    "name_cer": null,
+    "ocr_calls": 6,
+    "peak_rss": 943476,
+    "precision_ci": [
+      0.5655,
+      1.0
+    ],
+    "price_precision": 1.0,
+    "price_recall_ci": [
+      0.4365,
+      0.9699
+    ],
+    "read_joint": 0,
+    "read_price": 5,
+    "readable": 5,
+    "readable_price_recall": 1.0,
+    "readable_recall_ci": [
+      0.5655,
+      1.0
+    ],
+    "seconds": 2.8786384319996614,
+    "seconds_per_input_minute": 172.71895589998167,
+    "small_detected": 4,
+    "small_labels": 4,
+    "tracked": 6,
+    "tracks": 6,
+    "unknown_truth_accepted": 0,
+    "wrong": 0
+  }
+}

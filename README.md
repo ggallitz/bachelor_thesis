@@ -1,5 +1,7 @@
 # Bachelor Thesis Project
 
+For the offline MP4/MOV pilot, start with the [local demo](pilot/README.md), [fixture results](pilot/RESULTS.md) and [capture protocol](pilot/CAPTURE.md). The Gradio proof of concept below uses a hosted service.
+
 This repository contains the technical proof of concept developed as part of my bachelor thesis.
 
 The project explores how analog shelf information in brick-and-mortar grocery retail can be transformed into structured digital data using computer vision. More specifically, it focuses on detecting price tags in shelf images, extracting relevant information such as product names and prices, and storing the results in a machine-readable format.
@@ -35,6 +37,7 @@ The full pipeline can be tested through the Gradio app.
 2. Install the required dependencies:
    ```bash
    pip install -r requirements.txt
+   ```
 
 3.	Add your own OpenAI API key to the .env file:
 

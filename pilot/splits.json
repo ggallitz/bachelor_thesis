@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "status": "fixture only, no real train/dev/test assignments",
+  "groups": [
+    {
+      "split": "smoke",
+      "session": "mock",
+      "shelf": "grocery-montage",
+      "labels": [
+        {
+          "id": "g0",
+          "selling": null,
+          "readable": false,
+          "name": "DELIKATO Meerrettich",
+          "barcode": "Code 128 2009010038438"
+        },
+        {
+          "id": "g1",
+          "selling": "1.15",
+          "readable": true,
+          "name": "DELIKATO Sauce Hollandaise",
+          "unit": "3.83",
+          "barcode": "Code 128 2009010355375"
+        },
+        {
+          "id": "g2",
+          "selling": "1.15",
+          "readable": true,
+          "name": "DELIKATO Feinschmecker Saucen",
+          "unit": "3.83",
+          "barcode": "Code 128 29020102"
+        },
+        {
+          "id": "g3",
+          "selling": "1.39",
+          "readable": true,
+          "name": "ASIA GREEN GARDEN Sojasauce",
+          "unit": "5.56",
+          "barcode": "Code 128 29020058"
+        }
+      ]
+    },
+    {
+      "split": "smoke",
+      "session": "stationery",
+      "shelf": "portrait-pan",
+      "labels": [
+        {
+          "id": "s0",
+          "selling": "1.69",
+          "readable": true,
+          "box": [
+            181,
+            53,
+            639,
+            188
+          ]
+        },
+        {
+          "id": "s1",
+          "selling": "2.99",
+          "readable": true,
+          "box": [
+            0,
+            318,
+            117,
+            363
+          ]
+        },
+        {
+          "id": "s2",
+          "selling": "0.99",
+          "readable": true,
+          "box": [
+            400,
+            348,
+            608,
+            402
+          ]
+        },
+        {
+          "id": "s3",
+          "selling": "1.49",
+          "readable": true,
+          "box": [
+            89,
+            411,
+            222,
+            442
+          ]
+        },
+        {
+          "id": "s4",
+          "selling": "0.99",
+          "readable": true,
+          "box": [
+            565,
+            443,
+            708,
+            478
+          ]
+        },
+        {
+          "id": "s5",
+          "selling": null,
+          "readable": false,
+          "box": [
+            0,
+            403,
+            31,
+            429
+          ]
+        }
+      ]
+    }
+  ]
+}

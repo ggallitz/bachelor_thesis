@@ -1,0 +1,13 @@
+{
+  "engine": "v4",
+  "stride": 2,
+  "k": 3,
+  "tracker": "iou",
+  "confidence": 0.15,
+  "start": 0.45,
+  "padding": 0.025,
+  "tiles": false,
+  "rectify": false,
+  "sharpen": false,
+  "size": 640
+}

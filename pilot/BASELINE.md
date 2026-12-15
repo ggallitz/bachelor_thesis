@@ -1,0 +1,11 @@
+# Baseline before implementation
+
+Clean main at 6c0542035e9cad38370f40e071e4a1521300b778, isolated branch offline-shelf-pilot. No AGENTS.md, thesis PDF, full dataset, catalogue, session annotations or original video in checkout. README says training data available on request. No explicit media redistribution grant found. Keep derivatives local. Neither training overlap nor device provenance can be ruled out.
+
+Notebooks 01–03 cover model selection (v8s, 11s and 26s weights present), random search (16 trial directories, interrupted output, verification disabled) and final training. Final args specify YOLO11s, 640, SGD, 200 epoch budget, batch 32, device 0. Notebook 03 reports box P .9694, R .9636, AP50 .9875 and AP50–95 .8124. These are historical detection results only. Root best.pt matches the final best by SHA256 d9554ea8d46801575800c3b53b14606250cc18c65f65fafcf38a95d405a59ed9.
+
+python3 gradio_app.py failed immediately on missing gradio (system Python 3.14.4). requirements.txt omits openai and dotenv. detect/yolo_detector.py loads absent detect/weights/best.pt. Gradio video uses confidence .8 (.6 in helper) and saves annotated video only. Image flow crops at .8, sends each JPEG to hosted gpt-4o, appends article_name including brand and float price_eur, discards evidence and errors. No retailer number, GTIN or catalogue verification in that contract. No remote calls attempted. Original field scores and inference time unavailable. Avoid launching UI against originals because it deletes runs and cached crops.
+
+Preserve that code. Use the root checkpoint and local CPU RapidOCR with deterministic parsing for a new single-image proxy and temporal experiment. Four grocery JPEG crops include glare, perspective, fractional prices, tiny barcode text and secondary unit values. The separate 3024×4032 Gradio stationery photo includes edge labels and repeated .99 prices. Neither establishes coverage across retailers or electronic labels. Use derived motion only for integration tests.
+
+Notebook 03 records the training environment as Ultralytics 8.4.17, Python 3.11.9, torch 2.5.1+cu121 and GeForce RTX 4090 (24,564 MiB). A macOS path in notebook 01 does not establish an Apple Silicon runtime. The current host reports Linux aarch64 and no nvidia-smi. See [measurements](RESULTS.md) for the actual CPU replay.
